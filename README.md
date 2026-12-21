@@ -7,7 +7,7 @@ The project provides a modern interface for managing products, orders, customers
 
 ## 🔗 Live Demo
 
-**[View the live demo](https://your-project.vercel.app)**
+**[View the live demo](https://sina-init.github.io/shopvista/)**
 
 ## 🚀 Features
 
