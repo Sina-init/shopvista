@@ -1,0 +1,27 @@
+.input{
+    width:24rem;
+    height:30px;
+}
+
+@media(max-width:991px){
+    .input{
+        width:20rem;
+        height: 25px; ;
+    }
+}
+
+@media(max-width:626px){
+    .input{
+        width:min(15rem, calc(100vw - 8rem));
+        height: 20px;
+    }
+}
+
+.input:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.font{
+    font-size: 0.8rem;
+}

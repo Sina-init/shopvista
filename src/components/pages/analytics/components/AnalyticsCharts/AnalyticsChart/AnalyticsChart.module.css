@@ -1,0 +1,21 @@
+.text{
+    font-size: clamp(0.813rem, 1.5vw, 0.94rem);
+}
+
+
+
+.blueBoxText1{
+    width:24px;
+    height:10px;
+    background-color:#0284C7;
+}
+
+.greenBoxText2{
+    width:24px;
+    height:10px;
+    background-color:#16A34A;
+}
+
+.chartBox{
+    height:300px ;
+}

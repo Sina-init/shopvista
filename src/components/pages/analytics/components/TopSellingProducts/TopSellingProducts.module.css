@@ -1,0 +1,29 @@
+.button{
+    font-size: 0.8rem;
+}
+
+.image{
+    width:70px;
+    height:70px;
+    object-fit: contain;
+}
+
+.text1{
+    font-size: 0.7rem;
+}
+.text2{
+    font-size: 0.9rem;
+}
+
+.text3{
+    font-size: 0.8rem;
+}
+
+.product{
+    transition: box-shadow 0.2s ease;
+}
+
+.product:hover{
+    box-shadow:0 4px 13px rgb(0,0,0,0.08);
+
+}

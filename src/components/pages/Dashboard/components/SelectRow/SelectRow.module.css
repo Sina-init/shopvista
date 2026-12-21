@@ -1,0 +1,43 @@
+.select{
+    width: 142px !important ;
+    height: 30px !important;
+    text-align: center;
+    text-align-last: center;
+    -moz-text-align-last: center;
+    font-size: 0.7rem !important;
+}
+
+.select:focus{
+    box-shadow: none;
+    border-color: rgba(26, 26, 26, 0.733);
+
+}
+
+.span{
+    font-size: 0.8rem !important;
+}
+
+@media(min-width:576px){
+    .select{
+        width: 155px !important;
+        font-size: 0.8rem !important;
+
+    }
+    .span{
+        font-size: 0.9rem !important;
+    }
+}
+
+@media(min-width:768px){
+    .select{
+        width: 185px !important;
+        font-size: 0.9rem !important;
+
+    }
+    .span{
+        font-size: 0.9rem !important;
+    }
+}
+
+
+

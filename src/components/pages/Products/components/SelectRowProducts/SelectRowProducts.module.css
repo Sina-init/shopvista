@@ -1,0 +1,31 @@
+.span{
+    font-size: 0.8rem !important;
+}
+
+
+@media(min-width:576px){
+
+    .span{
+        font-size: 0.9rem !important;
+    }
+}
+
+@media(min-width:768px){
+
+    .span{
+        font-size: 0.9rem !important;
+    }
+}
+
+.button{
+    width:165px ;
+    height: 35px;
+    border-radius: 8px;
+}
+
+@media(max-width:575px){
+    .button{
+        width: 95% !important;
+    }
+}
+

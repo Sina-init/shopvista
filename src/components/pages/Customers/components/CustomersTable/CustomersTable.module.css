@@ -1,0 +1,30 @@
+.segment{
+    width:4rem ;
+    height:2rem ;
+}
+
+.image{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.nowrap{
+    white-space: nowrap;
+}
+
+.table {
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .table {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+    .table {
+        font-size: 12px;
+    }
+}

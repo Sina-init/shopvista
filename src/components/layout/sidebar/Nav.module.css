@@ -1,0 +1,62 @@
+.nav{
+    background-color: #0F172A;
+    color: white;
+}
+
+.h2{
+    width: 100%;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.button{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin:2px auto ;
+    color:#94A3B8;
+    height: 40px;
+    background-color: transparent;
+    border: 0;
+    border-radius: 7px;
+    padding-left: 10px;
+    transition: background-color 0.2s ease,color 0.2s ease ;
+}
+
+.button:hover{
+    background-color: rgba(24, 114, 199, 0.979);
+    color:#FFFFFF;
+}
+
+.hamburger {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1001;
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.mobileNav {
+    position: fixed;
+    top: 0;
+    left: -230px;
+
+    width: 230px;
+    height: 100vh;
+
+    background: #0F172A;
+
+    z-index: 1000;
+
+    padding: 20px;
+
+    transition: left 0.3s ease;
+}
+
+.mobileNav.show {
+    left: 0;
+}
