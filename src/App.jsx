@@ -6,11 +6,11 @@ import Analytics from './components/pages/analytics/Analytics'
 import Payouts from './components/pages/Payouts/Payouts'
 import Customers from './components/pages/Customers/Customers'
 import Settings from './components/pages/Settings/Settings'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Route, Routes } from 'react-router-dom'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Nav></Nav>
       <Routes>
         <Route path="/" element={<Dashboard />} />
@@ -21,6 +21,6 @@ export default function App() {
         <Route path="/customers" element={<Customers />} />
         <Route path="/settings/*" element={<Settings />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
