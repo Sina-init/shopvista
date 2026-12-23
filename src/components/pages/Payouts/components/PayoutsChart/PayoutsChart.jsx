@@ -24,7 +24,7 @@ const data = [
 ];
 export default function PayoutsChart() {
   return (
-    <div className='bg-white p-2' style={{width:"100%",height:"360px",margin:"0 auto"}}>
+    <div className='bg-white p-2 overflow-hidden' style={{width:"100%",height:"360px",margin:"0 auto"}}>
         <div className='mt-2 mb-1 ms-4 fs-5'>
             <span>Earnings Trend</span>
         </div>
