@@ -20,7 +20,7 @@ export default function AnalyticsChart({chartData}) {
                     <span className={`small text-muted ${analyticsChartCss.text}`}><span className={`d-inline-block rounded-5 me-1 ${analyticsChartCss.blueBoxText1}`}></span>Revenue</span>
                     <span className={`small text-muted ${analyticsChartCss.text}`}><span className={`d-inline-block rounded-5 me-1 ${analyticsChartCss.greenBoxText2}`}></span>Orders</span>
                 </div>
-                <div className={`w-100 ${analyticsChartCss.chartBox} overflow-hidden`}>
+                <div className={`w-100 ${analyticsChartCss.chartBox}`}>
                     <ResponsiveContainer width="100%" height="100%">
                         <AreaChart data={displayData} margin={{top:10, right:10,left:0, bottom:0}}>
                             <CartesianGrid strokeDasharray="3 3" vertical={false} stroke='#f1f5f9'/>
