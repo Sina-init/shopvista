@@ -56,7 +56,7 @@ export default function PassPower({showPower,id,name}) {
     <div>
       <div className='d-inline-flex'>
           <div className='border border-1 d-flex'>
-            <input type={show?"password":"text"} id={id} name={name} ref={likeId} value={myValue} className= {`border-0 shadow-none ${passPowerCss.input}`} onChange={(e)=>{setMyValue(e.target.value)} }/>
+            <input type={show?"password":"text"} id={id} name={name} ref={likeId} value={myValue} className= {`border-0 shadow-none h-100 ${passPowerCss.input}`} onChange={(e)=>{setMyValue(e.target.value)} }/>
             <button className= {`border-0 bg-white flex-shrink-0`} style={{height:30 ,width:30}} onClick={()=>{
               setShow(!show)
               likeId.current.focus()
