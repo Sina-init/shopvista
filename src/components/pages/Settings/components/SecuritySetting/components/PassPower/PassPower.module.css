@@ -6,14 +6,12 @@
 @media(max-width:991px){
     .input{
         width:20rem;
-        height: 25px; ;
     }
 }
 
 @media(max-width:626px){
     .input{
         width:min(15rem, calc(100vw - 8rem));
-        height: 20px;
     }
 }
 
